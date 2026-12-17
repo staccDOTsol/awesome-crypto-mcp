@@ -1,3 +1,9 @@
+<a href="https://fullstacc.fun"><img src="https://fullstacc.fun/hero.svg" alt="FullStacc Radio — Night Shift 24/7. Listen live." width="100%"></a>
+
+▶ **[Listen live — FullStacc Radio 24/7](https://fullstacc.fun)** · [Embed the player](https://fullstacc.fun/embed) · [Stream URL](https://fullstacc.fun/stream)
+
+---
+
 # Awesome Crypto MCPs [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 **A curated list of the best Crypto, Blockchain & Web3 Model Context Protocol (MCP) servers — connect AI agents like Claude, Cursor, ChatGPT, and Claude Code to on-chain data, DEX trades, wallets, DeFi, NFTs, and trading.**
